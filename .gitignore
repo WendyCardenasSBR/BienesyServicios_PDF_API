@@ -1,0 +1,16 @@
+# Environment
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environment
+venv/
+
+# Output PDFs
+output/
+
+# Word temp files
+~$*.doc
